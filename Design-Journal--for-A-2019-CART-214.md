@@ -30,3 +30,4 @@ I am at a stage where I decided to read about composition, the graph system, and
 
 I edited the sketch to fit within a 3x3 grid system. I put the relevant main points of interests along the intersections and along the lines. I also looked up the rule of thirds, and the 3-point perspective rule on the Internet.
 
+I added falling guys and repeated some typography to create an effect of falling down "to earth", being roofless and all.
