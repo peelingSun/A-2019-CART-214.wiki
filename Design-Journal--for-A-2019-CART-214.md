@@ -28,3 +28,5 @@ That made me tweak the guy hanging above the house as the makeshift roof so that
 
 I am at a stage where I decided to read about composition, the graph system, and the design theory behind lines and points. I also want to review FFAR 250 as we spoke about framing this week and how this influences what we choose to include or not in our work. 
 
+I edited the sketch to fit within a 3x3 grid system. I put the relevant main points of interests along the intersections and along the lines. I also looked up the rule of thirds, and the 3-point perspective rule on the Internet.
+
